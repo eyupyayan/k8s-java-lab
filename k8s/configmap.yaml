@@ -1,0 +1,8 @@
+apiVersion: v1
+kind: ConfigMap
+metadata:
+  name: app-config
+  namespace: java-lab
+data:
+  APP_MESSAGE: "Hei Yup Yup. yup yup, dette kommer fra ConfigMap!"
+  PORT: "8080"
